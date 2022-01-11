@@ -8,8 +8,8 @@ So primarily this machine has four electric  motors and two medium sized  wodden
 
 | SI.NO. | COMPONENT | TYPE OF COMPONENT | MECHANISM | LINKS |
 | ------- | ----- | --- | -- | -- |
-|1.|Electric Motor|Electrical|Convert electrical energy into mechanicalL|https://5.imimg.com/data5/RU/NM/MY-5887010/electric-motor-500x500.jpg|
-|2.|wodden rods|-|used for combination of gears|https://5.imimg.com/data5/DU/VR/MY-1004131/Wooden-rod-500x500.jpg|
+|1.|Electric Motor|Electrical|Convert electrical energy into mechanicalL|https://assets.new.siemens.com/siemens/assets/api/uuid:5984add1-39da-457c-9e37-636371f5b91a/width:1125/crop:0,097:0,09964:0,797:0,79715/quality:high/simotics-keyvi-ie4-connect400-powerpoint.jpg|
+|2.|wodden rods|-|used for combination of gears|https://5.imimg.com/data5/SB/CW/GH/SELLER-27463858/wooden-round-rod-500x500.jpg|
 |3.|Thick cardboard gears| -| these gears will be used for crusing cups|https://youtu.be/FGfoy8fWTc8?t=8|
 |4.| Large plastic container|-|used for collecting the crushed paper cups|https://i.pinimg.com/474x/9d/72/d6/9d72d6085d17af829c4dfe98b92c4314.jpg|
 
