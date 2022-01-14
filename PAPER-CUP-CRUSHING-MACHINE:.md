@@ -1,4 +1,4 @@
-**NEED STATEMENT:- PAPER CUP CRUSHING MACHINE**
+# PERTINENT INFORMATION PRATEEK KANAUJIA 
 
 This machine will  provide a secure and convenient way  to destroy and  crush paper cups which will have several benefits like ease of transportation, less use of human resource , easy recycling etc. I did a research on this topic and here is some information I gathered which  will be useful for making this machine.
 
