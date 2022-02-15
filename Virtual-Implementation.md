@@ -9,3 +9,4 @@
 ## MOTOR HOLDER:-
 ![Holder](https://i.pinimg.com/originals/4f/60/ce/4f60ce61a717611201cbf425bd1a67ea.jpg)
 ## IR SENSOR:-
+![IR Sensor](https://i.pinimg.com/originals/29/aa/82/29aa82916a794c87830d9385c873bb5d.jpg)
