@@ -29,5 +29,7 @@
 |9.| LED BULB| ELECTRONIC COMPONENTS| INDICATION | 1 |Rs.  10|
 |10.|TOTAL AMOUNT OF SUBSYSTEM 2| - | - | - |Rs.2360|
 
+# SUBSYSTEM 3:-
 
+![](![image](https://drive.google.com/uc?export=view&id=1Cp2calXGwuLQIoLdtkXhpStPti9ecMAm)
 
