@@ -1,4 +1,6 @@
 # SUBSYSTEM 1:- 
+## CYLINDRICAL INPUT PIPE:-
+![Pipe](https://i.pinimg.com/originals/d6/67/91/d667914ebb4a1d513d200ad17dfdb0e2.jpg)
 # SUBSYSTEM 2:- 
 ## DC MOTOR:-
 ![Motor](https://i.pinimg.com/originals/66/a4/23/66a4230457918f758a76645f3b936895.jpg)
