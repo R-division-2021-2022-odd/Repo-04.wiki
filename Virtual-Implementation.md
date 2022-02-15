@@ -12,6 +12,7 @@
 ![IR Sensor](https://i.pinimg.com/originals/29/aa/82/29aa82916a794c87830d9385c873bb5d.jpg)
 
 # FLOWCHART OF SUBSYSTEM 2:-
+![FlowChart](https://i.pinimg.com/originals/ff/16/0d/ff160df85b7d8847a22d7914f2ded786.jpg)
 # COST OF MATERIALS FOR SUBSYSTEM 2:-
 | SERIAL NO. |COMPONENT NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT |
 | -   | - | - | - | - | - |
